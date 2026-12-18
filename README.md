@@ -145,3 +145,5 @@ Change these passwords and set a strong `JWT_SECRET` in `.env` before deployment
 ### Notes on reference features
 
 The blue customer service gallery, order tracking, customer management, payment recording, sales reporting, inventory and expense recording, activity logs, staff/rider accounts, and rider delivery workflow are implemented. True automatic SMS/email notifications require credentials and a paid or configured messaging/email provider; the current app does not send messages externally. The admin can record payment status on each order; a separate cash-register hardware/POS integration is not included.
+
+FreshWash contact information updated.
