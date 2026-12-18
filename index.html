@@ -1,4 +1,4 @@
-
+```html
 <!doctype html>
 <html lang="en">
 <head>
@@ -15,36 +15,6 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-  <!-- FRESHWASH CONTACT INFORMATION -->
-<section class="contact-section" id="contact">
-  <div class="contact-container">
-    <span class="eyebrow">WE ARE HERE TO HELP</span>
-    <h2>Get in Touch</h2>
-    <p>Have questions about your laundry? Contact FreshWash today.</p>
-
-    <div class="contact-info">
-      <div class="contact-card">
-        <div class="contact-icon">☎</div>
-        <h3>Call Us</h3>
-        <a href="tel:+6395349246253">+63 953 492 6253</a>
-      </div>
-
-      <div class="contact-card">
-        <div class="contact-icon">✉</div>
-        <h3>Customer Support</h3>
-        <p>Contact us for laundry services and order concerns.</p>
-      </div>
-
-      <div class="contact-card">
-        <div class="contact-icon">📍</div>
-        <h3>Our Location</h3>
-        <p>FreshWash Laundry Services</p>
-        <p>Location details coming soon.</p>
-      </div>
-    </div>
-  </div>
-</section>
 
   <!-- AUTHENTICATION SCREEN -->
   <section id="auth-screen" class="auth-screen" aria-label="FreshWash account access">
@@ -77,8 +47,6 @@
           <span class="brand-mark">f</span> freshwash<span class="brand-period">.</span>
         </div>
 
-        <!-- SHARED MESSAGE AREA -->
-        <!-- This stays visible on both login and registration screens. -->
         <div id="auth-message" aria-live="polite" aria-atomic="true"></div>
 
         <!-- LOGIN PANEL -->
@@ -145,10 +113,8 @@
 
           <form id="register-form" class="form-stack" novalidate>
 
-            <!-- FULL NAME -->
             <label>
               Full name
-
               <input
                 id="register-name"
                 name="fullName"
@@ -158,16 +124,13 @@
                 required
                 minlength="2"
               >
-
               <small class="field-hint">
                 Enter your complete name. At least 2 characters are required.
               </small>
             </label>
 
-            <!-- USERNAME -->
             <label>
               Username
-
               <input
                 id="register-username"
                 name="username"
@@ -178,17 +141,14 @@
                 minlength="3"
                 maxlength="30"
               >
-
               <small class="field-hint">
                 Use 3–30 characters. Letters, numbers, dots, underscores
                 and hyphens are allowed.
               </small>
             </label>
 
-            <!-- PASSWORD -->
             <label>
               Password
-
               <input
                 id="register-password"
                 name="password"
@@ -199,16 +159,13 @@
                 minlength="8"
                 aria-describedby="password-guidance"
               >
-
               <small class="field-hint" id="password-guidance">
                 Your password must contain at least 8 characters.
               </small>
             </label>
 
-            <!-- CONFIRM PASSWORD -->
             <label>
               Confirm password
-
               <input
                 id="register-confirm"
                 name="confirmPassword"
@@ -217,16 +174,13 @@
                 placeholder="Enter your password again"
                 required
               >
-
               <small class="field-hint">
                 Re-enter the same password to make sure it matches.
               </small>
             </label>
 
-            <!-- REGISTRATION INSTRUCTIONS -->
             <div class="registration-guidance">
               <strong>Before creating your account</strong>
-
               <ul>
                 <li>Complete all four required fields.</li>
                 <li>Choose a username that is not already registered.</li>
@@ -250,332 +204,4 @@
 
         </div>
 
-        <p class="auth-footnote">
-          By continuing, you agree to use FreshWash responsibly.
-          Your account details are kept separate from order-specific
-          pickup addresses.
-        </p>
-
-      </div>
-    </section>
-
-  </section>
-
-  <!-- MAIN APPLICATION -->
-  <div id="app-shell" class="app-shell hidden">
-
-    <header class="topbar">
-
-      <button
-        id="mobile-menu"
-        class="icon-button mobile-menu"
-        type="button"
-        aria-label="Open navigation"
-      >
-        ☰
-      </button>
-
-      <a class="brand" href="#overview">
-        <span class="brand-mark">f</span> freshwash<span class="brand-period">.</span>
-      </a>
-
-      <div class="topbar-right">
-
-        <div class="user-chip">
-          <span id="user-initial" class="user-initial">F</span>
-
-          <span>
-            <b id="user-name">FreshWash User</b>
-            <small id="user-role">Customer account</small>
-          </span>
-        </div>
-
-        <button id="logout-button" class="button button-outline" type="button">
-          Sign out
-        </button>
-
-      </div>
-
-    </header>
-
-    <div class="app-layout">
-
-      <!-- SIDEBAR -->
-      <aside id="sidebar" class="sidebar">
-
-        <span class="sidebar-label">WORKSPACE</span>
-
-        <nav class="sidebar-navigation" aria-label="Main navigation">
-        <button class="nav-item active" data-nav="overview">
-          <span>◫</span> Overview
-        </button>
-
-        <button class="nav-item" data-nav="place-order" data-role="customer">
-          <span>＋</span> Place an order
-        </button>
-
-        <button class="nav-item" data-nav="my-orders">
-          <span>▤</span>
-          <span data-role="customer">My orders</span>
-          <span data-role="admin">All orders</span>
-          <span data-role="rider">Assigned deliveries</span>
-        </button>
-
-        <button class="nav-item" data-nav="tracking" data-role="customer">
-          <span>⌕</span> Track an order
-        </button>
-
-        <button class="nav-item" data-nav="riders" data-role="admin"><span>🚴</span> Delivery riders</button>
-        <button class="nav-item" data-nav="operations" data-role="admin"><span>▦</span> Inventory & expenses</button>
-        <button class="nav-item" data-nav="reports" data-role="admin"><span>▥</span> Sales reports</button>
-        <button class="nav-item" data-nav="customers" data-role="admin">
-          <span>♙</span> Customers
-        </button>
-
-        <button class="nav-item" data-nav="profile" data-role="customer">
-          <span>◉</span> My profile
-        </button>
-        </nav>
-
-        <div class="sidebar-bottom">
-
-          <div class="help-card">
-            <span class="help-dot"></span>
-            <b>Need assistance?</b>
-            <p>
-              Contact the FreshWash team for service questions
-              and order concerns.
-            </p>
-          </div>
-
-          <span class="sidebar-version">
-            FRESHWASH · SERVICE PORTAL
-          </span>
-
-        </div>
-
-      </aside>
-
-      <!-- MAIN CONTENT -->
-      <main class="main-area">
-
-        <div class="page-topline">
-
-          <div>
-            <span class="eyebrow">FRESHWASH SERVICE PORTAL</span>
-            <h1 id="page-title">Overview</h1>
-          </div>
-
-          <span class="today-label" id="today-label">
-            LAUNDRY MADE SIMPLE
-          </span>
-
-        </div>
-
-        <!-- OVERVIEW -->
-        <section data-page="overview" class="page-section active">
-          <div id="dashboard-content">
-            <div class="spinner"></div>
-          </div>
-        </section>
-
-        <!-- PLACE ORDER -->
-        <section data-page="place-order" class="page-section">
-
-          <div class="page-intro">
-            <h2>Make room for a fresher day.</h2>
-            <p>
-              Choose a service, set your preferred date and review
-              your estimate before submitting.
-            </p>
-          </div>
-
-          <div class="content-panel">
-            <div id="order-form-panel"></div>
-          </div>
-
-        </section>
-
-        <!-- ORDERS -->
-        <section data-page="my-orders" class="page-section">
-
-          <div class="section-heading section-heading-page">
-            <div>
-              <span class="eyebrow">ORDER MANAGEMENT</span>
-              <h2>Order activity</h2>
-              <p>
-                Review order details, progress and payment status.
-              </p>
-            </div>
-          </div>
-
-          <div id="admin-filter-bar" data-role="admin" class="filter-bar">
-
-            <input
-              id="admin-search"
-              type="search"
-              placeholder="Search tracking number or customer"
-            >
-
-            <select id="admin-filter">
-              <option value="">All statuses</option>
-              <option>Received</option>
-              <option>Processing</option>
-              <option>Ready for Pickup</option>
-              <option>Completed</option>
-              <option>Cancelled</option>
-            </select>
-
-          </div>
-
-          <div id="customer-orders-list" class="order-list" data-role="customer"></div>
-          <div id="admin-orders-list" class="order-list" data-role="admin"></div>
-          <div id="rider-orders-list" class="order-list" data-role="rider"></div>
-
-        </section>
-
-        <!-- TRACKING -->
-        <section data-page="tracking" class="page-section">
-
-          <div class="page-intro">
-            <h2>Know where your laundry stands.</h2>
-            <p>
-              Enter the tracking number from your order confirmation.
-            </p>
-          </div>
-
-          <div class="content-panel tracking-panel">
-
-            <form id="tracking-form" class="tracking-form">
-
-              <label for="tracking-number">
-                Tracking number
-              </label>
-
-              <div>
-                <input
-                  id="tracking-number"
-                  type="text"
-                  placeholder="FW-XXXXXXXX-XXXX"
-                  required
-                >
-
-                <button class="button button-primary" type="submit">
-                  Track order →
-                </button>
-              </div>
-
-            </form>
-
-            <div id="tracking-result" class="tracking-result"></div>
-
-          </div>
-
-        </section>
-
-        <!-- CUSTOMERS -->
-        <section data-page="customers" class="page-section">
-
-          <div class="section-heading section-heading-page">
-            <div>
-              <span class="eyebrow">CUSTOMER DIRECTORY</span>
-              <h2>Registered customers</h2>
-              <p>
-                Review customer accounts and their order counts.
-              </p>
-            </div>
-          </div>
-
-          <div class="filter-bar">
-            <input
-              id="customer-search"
-              type="search"
-              placeholder="Search name or username"
-            >
-          </div>
-
-          <div id="customers-list" class="customer-list"></div>
-
-        </section>
-
-        <!-- ADMIN OPERATIONS -->
-        <section data-page="operations" class="page-section" data-role="admin">
-          <div class="page-intro"><h2>Business operations</h2><p>Monitor supplies and record day-to-day business expenses.</p></div>
-          <div class="content-panel">
-            <div class="section-heading"><div><span class="eyebrow">SUPPLY CONTROL</span><h2>Inventory</h2></div></div>
-            <form id="inventory-form" class="form-grid two-col">
-              <label>Item name<input id="inventory-name" required placeholder="Detergent, fabric softener..."></label>
-              <label>Quantity<input id="inventory-quantity" type="number" min="0" step="0.1" required placeholder="0"></label>
-              <label>Unit<input id="inventory-unit" required value="pcs"></label>
-              <label>Low stock alert at<input id="inventory-low" type="number" min="0" value="5"></label>
-              <button class="button button-primary" type="submit">＋ Add inventory item</button>
-            </form>
-            <div id="inventory-list" class="customer-list" style="margin-top:16px"></div>
-          </div>
-          <div class="content-panel" style="margin-top:16px">
-            <div class="section-heading"><div><span class="eyebrow">COST CONTROL</span><h2>Record an expense</h2></div></div>
-            <form id="expense-form" class="form-grid two-col">
-              <label>Expense description<input id="expense-title" required placeholder="Water bill, supplies..."></label>
-              <label>Category<select id="expense-category"><option>Utilities</option><option>Supplies</option><option>Maintenance</option><option>Delivery</option><option>Other</option></select></label>
-              <label>Amount (PHP)<input id="expense-amount" type="number" min="0.01" step="0.01" required></label>
-              <label>Date<input id="expense-date" type="date" required></label>
-              <button class="button button-primary" type="submit">＋ Save expense</button>
-            </form>
-            <div id="expenses-list" class="customer-list" style="margin-top:16px"></div>
-          </div>
-          <div class="content-panel" style="margin-top:16px">
-            <div class="section-heading"><div><span class="eyebrow">TEAM ACTIVITY</span><h2>Activity log</h2></div></div>
-            <div id="activity-list" class="customer-list"></div>
-          </div>
-        </section>
-
-        <!-- ADMIN REPORTS -->
-        <section data-page="reports" class="page-section" data-role="admin">
-          <div class="page-intro"><h2>Sales performance</h2><p>Review paid sales and order activity from FreshWash records.</p></div>
-          <div id="reports-content" class="metric-grid"></div>
-        </section>
-
-        <!-- RIDER MANAGEMENT: ADMIN ONLY -->
-        <section data-page="riders" class="page-section" data-role="admin">
-          <div class="page-intro"><h2>Delivery team</h2><p>Create rider accounts and manage your delivery team.</p></div>
-          <div class="content-panel">
-            <form id="rider-create-form" class="form-grid two-col">
-              <label>Rider full name<input id="rider-fullname" required minlength="2" placeholder="Full name"></label>
-              <label>Username<input id="rider-username" required minlength="3" placeholder="Login username"></label>
-              <label>Password<input id="rider-password" type="password" required minlength="8" placeholder="At least 8 characters"></label>
-              <button class="button button-primary" type="submit">＋ Create rider account</button>
-            </form>
-          </div>
-          <div class="content-panel" style="margin-top:16px"><div class="section-heading"><h2>Registered riders</h2></div><div id="riders-list" class="customer-list"></div></div>
-        </section>
-
-        <!-- PROFILE -->
-        <section data-page="profile" class="page-section">
-
-          <div class="page-intro">
-            <h2>Your account details.</h2>
-            <p>
-              These details identify your FreshWash customer account.
-            </p>
-          </div>
-
-          <div id="profile-content" class="content-panel profile-panel"></div>
-
-        </section>
-
-        <footer class="contact-footer">
-  <span>Need help? Contact FreshWash:</span>
-  <a href="tel:+639534926253">+63 953 492 6253</a>
-  <span>FreshWash Laundry Services · Care in every cycle.</span>
-</footer>
-
-      </main>
-
-    </div>
-
-  </div>
-
-  <script type="module" src="js/controller.js"></script>
-
-</body>
-</html>
+        
