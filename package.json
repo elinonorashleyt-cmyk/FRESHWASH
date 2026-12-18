@@ -1,0 +1,25 @@
+{
+  "name": "freshwash-laundry-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FreshWash laundry service and order management system - ITPFE 1 final project",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed.js",
+    "check": "node --check server/index.js && node --check server/db.js && node --check server/routes/auth.js && node --check server/routes/orders.js && node --check js/controller.js && node --check js/model.js && node --check js/logic.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
